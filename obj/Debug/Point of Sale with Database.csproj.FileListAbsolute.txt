@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\Point of Sale with Database\Point of Sale with Database\obj\Debug\Point of Sale with Database.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Point of Sale with Database\Point of Sale with Database\obj\Debug\Point of Sale with Database.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Point of Sale with Database\Point of Sale with Database\bin\Debug\Point of Sale with Database.exe.config
+C:\Users\user\source\repos\Point of Sale with Database\Point of Sale with Database\bin\Debug\Point of Sale with Database.exe
+C:\Users\user\source\repos\Point of Sale with Database\Point of Sale with Database\bin\Debug\Point of Sale with Database.pdb
+C:\Users\user\source\repos\Point of Sale with Database\Point of Sale with Database\obj\Debug\Point of Sale with Database.exe
+C:\Users\user\source\repos\Point of Sale with Database\Point of Sale with Database\obj\Debug\Point of Sale with Database.pdb
+C:\Users\user\source\repos\Point of Sale with Database\Point of Sale with Database\obj\Debug\Point of Sale with Database.exe.config
